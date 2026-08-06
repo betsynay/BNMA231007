@@ -1,6 +1,6 @@
 # BNMA231007
 
-Manipulación de repositorios
+Repository Management
 
 **Student:** Betsy Nayeli Martinez Alvarado
 
