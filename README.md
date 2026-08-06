@@ -6,4 +6,4 @@ Manipulación de repositorios
 
 A simple project to practice creating repositories, making commits, and using Git commands.
 
-**Date:** 03/08/2026
+**Date:** 06/08/2026
