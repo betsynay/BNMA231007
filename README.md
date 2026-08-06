@@ -1,5 +1,9 @@
 # BNMA231007
-Manipulacion de repositorios
-Betsy Nayeli Martinez Alvarado
+
+Manipulación de repositorios
+
+**Student:** Betsy Nayeli Martinez Alvarado
+
 A simple project to practice creating repositories, making commits, and using Git commands.
-Date: 03/08/2026
+
+**Date:** 03/08/2026
